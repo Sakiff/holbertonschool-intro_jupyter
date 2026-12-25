@@ -4,8 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "toc_visible": true,
-      "authorship_tag": "ABX9TyPWg8EES0e4g9nCAoKGrICF",
+      "authorship_tag": "ABX9TyNjrRae1BuhrrSxGCUfGzvL",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -29,13 +28,36 @@
     },
     {
       "cell_type": "code",
-      "execution_count": null,
+      "execution_count": 2,
       "metadata": {
         "id": "8FDRuSBCrV56"
       },
       "outputs": [],
       "source": [
         "name=\"Sakif\""
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(name)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BBmiICH0tzGF",
+        "outputId": "6f975059-7e94-4bf4-f6c0-f86d635c4342"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Sakif\n"
+          ]
+        }
       ]
     }
   ]
